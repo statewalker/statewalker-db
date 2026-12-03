@@ -1,5 +1,17 @@
 # @statewalker/db-sqlite-browser
 
+## 0.2.6
+
+### Patch Changes
+
+- Release of the changes since the last published version:
+  
+  - files changed: dist/index.d.mts, dist/index.d.mts.map, dist/index.mjs
+- Updated dependencies
+- Updated dependencies
+  - @statewalker/db-api@0.1.8
+  - @statewalker/db-sqlite@0.1.5
+
 ## 0.2.5
 
 ### Patch Changes

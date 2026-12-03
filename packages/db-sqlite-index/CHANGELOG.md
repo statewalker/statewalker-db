@@ -1,5 +1,17 @@
 # @statewalker/db-sqlite-index
 
+## 0.1.5
+
+### Patch Changes
+
+- Release of the changes since the last published version:
+  
+  - files changed: dist/ngram.d.mts, dist/ngram.d.mts.map, dist/ngram.mjs, dist/ngram.mjs.map, dist/prefix-CTeW1EwH.mjs, 7 more
+- Updated dependencies
+- Updated dependencies
+  - @statewalker/db-api@0.1.8
+  - @statewalker/db-sqlite@0.1.5
+
 ## 0.1.4
 
 ### Patch Changes

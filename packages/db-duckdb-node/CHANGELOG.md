@@ -1,5 +1,21 @@
 # @statewalker/db-duckdb-node
 
+## 0.3.0
+
+### Minor Changes
+
+- Release of the changes since the last published version:
+  
+  - @duckdb/node-api ^1.5.5-r.4 -> ^2.0.0-r.1
+  - files changed: dist/index.d.mts, dist/index.d.mts.map, dist/index.mjs
+
+### Patch Changes
+
+- Updated dependencies
+- Updated dependencies
+  - @statewalker/db-api@0.1.8
+  - @statewalker/db-sqlite@0.1.5
+
 ## 0.2.1
 
 ### Patch Changes

@@ -1,5 +1,17 @@
 # @statewalker/db-sqlite-do
 
+## 0.1.5
+
+### Patch Changes
+
+- Release of the changes since the last published version:
+  
+  - files changed: dist/do-sqlite-db-DJggXVmp.d.mts, dist/do-sqlite-db-DJggXVmp.d.mts.map, dist/do-sqlite-db-nKIypUic.d.mts, dist/do-sqlite-db-nKIypUic.d.mts.map, dist/fake.d.mts, 4 more
+- Updated dependencies
+- Updated dependencies
+  - @statewalker/db-api@0.1.8
+  - @statewalker/db-sqlite@0.1.5
+
 ## 0.1.4
 
 ### Patch Changes

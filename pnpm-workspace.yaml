@@ -9,13 +9,13 @@ catalog:
   "@electric-sql/pglite": ^0.6.0
   # pgvector left the pglite package in 0.5 (was @electric-sql/pglite/vector)
   "@electric-sql/pglite-pgvector": ^0.1.0
-  '@biomejs/biome': ^2.5.15
-  '@duckdb/duckdb-wasm': 1.33.1-dev119.0
-  '@duckdb/node-api': ^1.5.5-r.4
-  '@playwright/test': ^1.63.0
-  '@types/node': ^26.6.4
-  '@vitest/browser': ^5.0.3
-  '@vitest/browser-playwright': ^5.0.3
+  "@biomejs/biome": ^2.5.15
+  "@duckdb/duckdb-wasm": 1.33.1-dev119.0
+  "@duckdb/node-api": ^1.5.5-r.4
+  "@playwright/test": ^1.63.0
+  "@types/node": ^26.6.4
+  "@vitest/browser": ^5.0.3
+  "@vitest/browser-playwright": ^5.0.3
   playwright: ^1.63.0
   rimraf: ^6.1.3
   tsdown: ^0.23.0

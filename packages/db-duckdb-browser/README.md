@@ -99,16 +99,13 @@ Persistent on OPFS, with bundles served by Vite from your own origin (add
 
 ```ts
 import { newBrowserDuckDb } from "@statewalker/db-duckdb-browser";
-import mvpWasm from "@duckdb/duckdb-wasm/dist/duckdb-mvp.wasm?url";
-import mvpWorker from "@duckdb/duckdb-wasm/dist/duckdb-browser-mvp.worker.js?url";
-import ehWasm from "@duckdb/duckdb-wasm/dist/duckdb-eh.wasm?url";
-import ehWorker from "@duckdb/duckdb-wasm/dist/duckdb-browser-eh.worker.js?url";
+import baseWasm from "@duckdb/duckdb-wasm/dist/duckdb-base.wasm?url";
+import baseWorker from "@duckdb/duckdb-wasm/dist/duckdb-browser-base.worker.js?url";
 
 const db = await newBrowserDuckDb({
   path: "opfs://app.duckdb",
   bundles: {
-    mvp: { mainModule: mvpWasm, mainWorker: mvpWorker },
-    eh: { mainModule: ehWasm, mainWorker: ehWorker },
+    base: { mainModule: baseWasm, mainWorker: baseWorker },
   },
 });
 await db.exec("CREATE TABLE IF NOT EXISTS notes (id INTEGER, body VARCHAR)");

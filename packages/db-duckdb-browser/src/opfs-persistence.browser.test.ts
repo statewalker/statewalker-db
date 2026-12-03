@@ -1,8 +1,6 @@
 import type { DuckDBBundles } from "@duckdb/duckdb-wasm";
-import ehWorker from "@duckdb/duckdb-wasm/dist/duckdb-browser-eh.worker.js?url";
-import mvpWorker from "@duckdb/duckdb-wasm/dist/duckdb-browser-mvp.worker.js?url";
-import ehWasm from "@duckdb/duckdb-wasm/dist/duckdb-eh.wasm?url";
-import mvpWasm from "@duckdb/duckdb-wasm/dist/duckdb-mvp.wasm?url";
+import baseWasm from "@duckdb/duckdb-wasm/dist/duckdb-base.wasm?url";
+import baseWorker from "@duckdb/duckdb-wasm/dist/duckdb-browser-base.worker.js?url";
 import type { Db } from "@statewalker/db-api";
 import { afterEach, describe, expect, it } from "vitest";
 import { newBrowserDuckDb } from "./browser-duckdb.js";
@@ -20,8 +18,7 @@ import { newBrowserDuckDb } from "./browser-duckdb.js";
  * reopened database had no tables). Fixed by pinning duckdb-wasm 1.33.1-dev65.0.
  */
 const bundles: DuckDBBundles = {
-  mvp: { mainModule: mvpWasm, mainWorker: mvpWorker },
-  eh: { mainModule: ehWasm, mainWorker: ehWorker },
+  base: { mainModule: baseWasm, mainWorker: baseWorker },
 };
 
 describe("newBrowserDuckDb on OPFS", () => {

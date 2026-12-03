@@ -11,13 +11,9 @@ export async function openWasmNodeConnection(): Promise<duckdb.DuckDBConnection>
   const require = createRequire(import.meta.url);
   const dist = dirname(require.resolve("@duckdb/duckdb-wasm/blocking"));
   const bundles: duckdb.DuckDBBundles = {
-    mvp: {
-      mainModule: join(dist, "duckdb-mvp.wasm"),
-      mainWorker: join(dist, "duckdb-node-mvp.worker.cjs"),
-    },
-    eh: {
-      mainModule: join(dist, "duckdb-eh.wasm"),
-      mainWorker: join(dist, "duckdb-node-eh.worker.cjs"),
+    base: {
+      mainModule: join(dist, "duckdb-base.wasm"),
+      mainWorker: join(dist, "duckdb-node-base.worker.cjs"),
     },
   };
   const db = await duckdb.createDuckDB(bundles, new duckdb.VoidLogger(), duckdb.NODE_RUNTIME);

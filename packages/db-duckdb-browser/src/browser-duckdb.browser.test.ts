@@ -252,10 +252,11 @@ describe("newBrowserDuckDb", () => {
       const shim = (url: string) =>
         URL.createObjectURL(new Blob([`importScripts("${url}");`], { type: "text/javascript" }));
       return {
-        mvp: { mainModule: cdn.mvp.mainModule, mainWorker: shim(cdn.mvp.mainWorker as string) },
-        eh: cdn.eh && {
-          mainModule: cdn.eh.mainModule,
-          mainWorker: shim(cdn.eh.mainWorker as string),
+        base: { mainModule: cdn.base.mainModule, mainWorker: shim(cdn.base.mainWorker) },
+        threads: cdn.threads && {
+          mainModule: cdn.threads.mainModule,
+          mainWorker: shim(cdn.threads.mainWorker),
+          pthreadWorker: shim(cdn.threads.pthreadWorker),
         },
       };
     }

@@ -19,9 +19,10 @@ pnpm add @statewalker/db-pglite @electric-sql/pglite
 pnpm add @electric-sql/pglite-pgvector   # only for the pgvector example below
 ```
 
-`@electric-sql/pglite` (`^0.5.15`) is a peer dependency: install it yourself, so the driver and
+`@electric-sql/pglite` (`^0.5.15 || ^0.6.0`) is a peer dependency: install it yourself, so the driver and
 the extensions you pass share one PGlite. Pick the PGlite version your extensions are built for
-(`@electric-sql/pglite-pgvector@0.0.16` needs PGlite `0.5.15`, `0.0.17` needs `0.5.16`).
+(`@electric-sql/pglite-pgvector@0.0.16` needs PGlite `0.5.15`, `0.0.17` needs `0.5.16`, `0.1.0`
+needs `0.6.0`).
 
 | Import | Gives | Environment |
 | --- | --- | --- |

@@ -1,6 +1,6 @@
 {
   "name": "@statewalker/db-rpc",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": false,
   "type": "module",
   "description": "A @statewalker/db-api Db over any RPC: results paged so no message has to hold a large one, keyed retries, and a read-only server mode whose every call is rolled back.",

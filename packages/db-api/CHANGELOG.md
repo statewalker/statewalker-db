@@ -1,5 +1,13 @@
 # @statewalker/db-api
 
+## 0.1.8
+
+### Patch Changes
+
+- Release of the changes since the last published version:
+  
+  - files changed: dist/index.d.mts, dist/index.d.mts.map
+
 ## 0.1.7
 
 ### Patch Changes

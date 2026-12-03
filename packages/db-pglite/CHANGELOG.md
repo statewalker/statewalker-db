@@ -1,5 +1,17 @@
 # @statewalker/db-pglite
 
+## 0.3.2
+
+### Patch Changes
+
+- f98f18b: The `@electric-sql/pglite` peer range is now `^0.5.15 || ^0.6.0`, so PGlite 0.6 and
+  `@electric-sql/pglite-pgvector` 0.1.0 (which needs PGlite 0.6.0) install without a peer conflict.
+  The driver is tested against PGlite 0.6.0.
+- Updated dependencies
+- Updated dependencies
+  - @statewalker/db-api@0.1.8
+  - @statewalker/db-sqlite@0.1.5
+
 ## 0.3.1
 
 ### Patch Changes

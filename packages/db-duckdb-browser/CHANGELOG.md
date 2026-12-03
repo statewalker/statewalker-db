@@ -1,5 +1,21 @@
 # @statewalker/db-duckdb-browser
 
+## 0.3.0
+
+### Minor Changes
+
+- f98f18b: Moves to `@duckdb/duckdb-wasm` 1.33.1-dev119.0. Its `DuckDBBundles` no longer has the `mvp` and
+  `eh` bundles: `options.bundles` now takes `base` (`duckdb-base.wasm`,
+  `duckdb-browser-base.worker.js`) and an optional `threads` bundle. The README's self-hosting
+  example shows the new files.
+
+### Patch Changes
+
+- Updated dependencies
+- Updated dependencies
+  - @statewalker/db-api@0.1.8
+  - @statewalker/db-sqlite@0.1.5
+
 ## 0.2.1
 
 ### Patch Changes

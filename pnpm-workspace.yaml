@@ -6,7 +6,7 @@ packages:
 catalog:
   "@changesets/cli": ^3.0.3
   "@sqlite.org/sqlite-wasm": 3.53.0-build1
-  "@electric-sql/pglite": ^0.6.0
+  "@electric-sql/pglite": ^0.5.15 || ^0.6.0
   # pgvector left the pglite package in 0.5 (was @electric-sql/pglite/vector)
   "@electric-sql/pglite-pgvector": ^0.1.0
   "@biomejs/biome": ^2.5.15
